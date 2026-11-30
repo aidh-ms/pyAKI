@@ -2865,14 +2865,14 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pymdown-extensions"
-version = "13.1.1"
+version = "13.1.2"
 description = "Extension pack for Python Markdown."
 optional = false
 python-versions = ">=3.11.5"
 groups = ["docs"]
 files = [
-    {file = "pymdown_extensions-13.1.1-py3-none-any.whl", hash = "sha256:eadd3c66e1c44249cde54be202606f52cbf798ffdc334e060ed7d15800bab3a0"},
-    {file = "pymdown_extensions-13.1.1.tar.gz", hash = "sha256:975384d42127906a014ed0770ab7d5b0d747a24f2635b9eba8571791455781d3"},
+    {file = "pymdown_extensions-13.1.2-py3-none-any.whl", hash = "sha256:20eec6babdadcdb47b5a91b3e69ff9f846d506e887125dcb027518c47d412693"},
+    {file = "pymdown_extensions-13.1.2.tar.gz", hash = "sha256:724701395585d027fb18a6ad3377636570bac4f2917ed809f06cbc811d7e60bb"},
 ]
 
 [package.dependencies]
