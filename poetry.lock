@@ -2865,22 +2865,22 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pymdown-extensions"
-version = "13.1.2"
+version = "14.0"
 description = "Extension pack for Python Markdown."
 optional = false
 python-versions = ">=3.11.5"
 groups = ["docs"]
 files = [
-    {file = "pymdown_extensions-13.1.2-py3-none-any.whl", hash = "sha256:20eec6babdadcdb47b5a91b3e69ff9f846d506e887125dcb027518c47d412693"},
-    {file = "pymdown_extensions-13.1.2.tar.gz", hash = "sha256:724701395585d027fb18a6ad3377636570bac4f2917ed809f06cbc811d7e60bb"},
+    {file = "pymdown_extensions-14.0-py3-none-any.whl", hash = "sha256:575da9cdb2b196a919896c14a549fc337bb5ec04331f7e9e02cc635cfcbec8b1"},
+    {file = "pymdown_extensions-14.0.tar.gz", hash = "sha256:d2bc372f0e6ebd9b47ceaca2ff135caa52332852fa75179a6bdc69d8bd9ab326"},
 ]
 
 [package.dependencies]
-markdown = ">=3.10.3"
+markdown = ">=3.11.0"
 pyyaml = "*"
 
 [package.extras]
-extra = ["pygments (>=2.19.1)"]
+extra = ["pygments (>=2.20.0)"]
 
 [[package]]
 name = "pytest"
@@ -4108,4 +4108,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "5277984f79e4d816f05c0693dbabe8298d7a9f0e3c10923a0bcd5b450da21585"
+content-hash = "309daa934d52c13de996284da15b0c6f897f570620f5823b4d1e8acd606e5f86"
